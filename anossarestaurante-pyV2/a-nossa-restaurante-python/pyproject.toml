@@ -1,0 +1,10 @@
+[project]
+name = "a-nossa-restaurante-python"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = [
+    "Flask==3.1.0",
+]
+
+[tool.vercel]
+entrypoint = "api.index:app"
